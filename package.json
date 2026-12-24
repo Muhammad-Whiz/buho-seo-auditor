@@ -1,0 +1,13 @@
+{
+  "name": "buho-seo-auditor",
+  "version": "1.0.0",
+  "description": "CLI tech SEO auditor that generates white-label Spanish HTML reports. Zero dependencies.",
+  "bin": { "buho-audit": "./auditor.js" },
+  "scripts": {
+    "start": "node auditor.js"
+  },
+  "engines": { "node": ">=14" },
+  "keywords": ["seo", "auditor", "white-label", "report", "uruguay"],
+  "author": "Búho Labs — Muhammad Whiz",
+  "license": "MIT"
+}

@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0B0A14"/>
+      <stop offset="60%" stop-color="#14101F"/>
+      <stop offset="100%" stop-color="#1E1430"/>
+    </linearGradient>
+    <linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#F472B6" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#F472B6" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#EC4899" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sw { animation: sw 8s ease-in-out infinite alternate; }
+    @keyframes sw { from { transform: translateX(-500px);} to { transform: translateX(500px);} }
+    .tw { animation: tw 3.4s ease-in-out infinite; }
+    .tw.d1 { animation-delay: .8s; } .tw.d2 { animation-delay: 1.6s; } .tw.d3 { animation-delay: 2.4s; }
+    @keyframes tw { 0%,100% { opacity:.12; } 50% { opacity:.85; } }
+    .bob { animation: bob 4.5s ease-in-out infinite; transform-origin: center; }
+    @keyframes bob { 0%,100% { transform: translateY(0);} 50% { transform: translateY(-8px);} }
+    .lid { animation: blink 5.5s ease-in-out infinite; transform-origin: center; }
+    @keyframes blink { 0%,92%,100% { transform: scaleY(0);} 95%,97% { transform: scaleY(1);} }
+    .ring { animation: ring 4s ease-in-out infinite; transform-origin: 600px 150px; }
+    @keyframes ring { 0%,100% { opacity:.25; transform: scale(1);} 50% { opacity:.65; transform: scale(1.05);} }
+  </style>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <g fill="#F5EFE6">
+    <circle class="tw" cx="140" cy="80" r="2.2"/>
+    <circle class="tw d1" cx="300" cy="150" r="1.7"/>
+    <circle class="tw d2" cx="460" cy="60" r="2"/>
+    <circle class="tw d3" cx="840" cy="70" r="2.2"/>
+    <circle class="tw d1" cx="1000" cy="140" r="1.7"/>
+    <circle class="tw d2" cx="1120" cy="70" r="2"/>
+    <circle class="tw d3" cx="180" cy="330" r="1.6"/>
+    <circle class="tw" cx="1040" cy="330" r="1.9"/>
+  </g>
+  <circle class="ring" cx="600" cy="150" r="118" fill="none" stroke="url(#acc)" stroke-opacity="0.5" stroke-width="1.6"/>
+  <g class="bob">
+    <path d="M540 78 L560 30 L584 66 Z" fill="#2A2140"/>
+    <path d="M660 78 L640 30 L616 66 Z" fill="#2A2140"/>
+    <ellipse cx="600" cy="150" rx="92" ry="86" fill="#2A2140"/>
+    <ellipse cx="600" cy="150" rx="76" ry="70" fill="#3A2E58"/>
+    <circle cx="566" cy="142" r="34" fill="#14101F"/>
+    <circle cx="634" cy="142" r="34" fill="#14101F"/>
+    <circle cx="566" cy="142" r="17" fill="url(#acc)"/>
+    <circle cx="634" cy="142" r="17" fill="url(#acc)"/>
+    <g class="pupil">
+      <circle cx="566" cy="142" r="8" fill="#14101F"/>
+      <circle cx="634" cy="142" r="8" fill="#14101F"/>
+    </g>
+    <g class="lid" fill="#3A2E58">
+      <ellipse cx="566" cy="142" rx="18" ry="18"/>
+      <ellipse cx="634" cy="142" rx="18" ry="18"/>
+    </g>
+    <path d="M600 152 L592 168 L608 168 Z" fill="#E8933A"/>
+    <path d="M544 232 Q600 200 656 232 L656 288 Q600 316 544 288 Z" fill="#2A2140"/>
+    <g stroke="#F472B6" stroke-width="2" stroke-linecap="round" opacity="0.65">
+      <path d="M570 250 q10 10 20 0 M610 250 q10 10 20 0"/>
+      <path d="M580 272 q10 10 20 0 M620 272 q10 10 20 0"/>
+    </g>
+    <!-- product glyph badge -->
+    <g transform="translate(240,0)">
+      <circle cx="314" cy="212" r="28" fill="none" stroke="#EC4899" stroke-width="10"/><path d="M334 232 l26 26" stroke="#EC4899" stroke-width="12" stroke-linecap="round"/>
+    </g>
+  </g>
+  <text x="600" y="356" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="46" letter-spacing="10" fill="#F5EFE6" font-weight="bold">TECH SEO AUDITOR</text>
+  <text x="600" y="392" text-anchor="middle" font-family="Verdana, sans-serif" font-size="13" letter-spacing="4" fill="#EC4899">AUDITORÍA CLI + PDF WHITE-LABEL · EN ESPAÑOL</text>
+  <rect class="sw" x="100" width="300" height="420" fill="url(#sweep)"/>
+</svg>
